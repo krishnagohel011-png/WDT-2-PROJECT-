@@ -1,139 +1,120 @@
 <!DOCTYPE html>
 <html lang="en">
 
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Home | MelodyMart</title>
-        <link rel="stylesheet" href="css/style.css">
-    </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | MelodyMart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-    <body>
-        <header class="header">
-            <a href="index.html" class="logo">MelodyMart</a>
-            <button id="menuBtn" class="menu-btn"
-                aria-label="Open navigation">Menu</button>
-            <nav id="nav">
-                <ul>
-                    <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="about.html">About</a></li>
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">MelodyMart</a>
+        <button id="menuBtn" class="menu-btn" aria-label="Open navigation">Menu</button>
+        <nav id="nav">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Instruments</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+        <button id="themeBtn" class="theme-btn" aria-label="Toggle theme">Dark mode</button>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>Make music, starting here.</h1>
+            <p>Find guitars, keyboards, drums and more at our music shop in Rajkot.
+            </p>
+            <form action="products.html" class="search-row">
+                <input type="text" name="q" aria-label="Search instruments" placeholder="Search instruments (e.g. guitar)">
+                <button class="btn" type="submit">Search</button>
+            </form>
+        </section>
+        <section class="section">
+            <h2>Featured Instruments</h2>
+            <div class="slider" id="slider">
+                <div class="slide"><img src="images/acoustic-guitar.svg" alt="Acoustic Guitar">
+                    <div class="cap">Acoustic Guitar</div>
+                </div>
+                <div class="slide"><img src="images/digital-piano.svg" alt="Digital Piano">
+                    <div class="cap">Digital Piano</div>
+                </div>
+                <div class="slide"><img src="images/drum-kit.svg" alt="Drum Kit">
+                    <div class="cap">Drum Kit</div>
+                </div>
+                <div class="slide"><img src="images/violin.svg" alt="Violin">
+                    <div class="cap">Violin</div>
+                </div>
+                <div class="slide"><img src="images/trumpet.svg" alt="Trumpet">
+                    <div class="cap">Trumpet</div>
+                </div>
+                <button class="arrow prev" id="prev" aria-label="Previous slide"><span
+                            aria-hidden="true">&#8592;</span></button>
+                <button class="arrow next" id="next" aria-label="Next slide"><span
+                            aria-hidden="true">&#8594;</span></button>
+                <div class="dots" id="dots"></div>
+            </div>
+        </section>
+        <section class="section">
+            <h2>Popular Picks</h2>
+            <div class="grid">
+                <div class="card" data-name="Acoustic Guitar Strings">
+                    <img src="images/acoustic-guitar.svg" alt="Acoustic Guitar">
+                    <div class="card-b">
+                        <h3>Acoustic Guitar</h3><span class="tag">Strings</span>
+                        <p class="price">₹8,500</p><a class="btn small" href="contact.html">Enquire</a></div>
+                </div>
+                <div class="card" data-name="Digital Piano Keys">
+                    <img src="images/digital-piano.svg" alt="Digital Piano">
+                    <div class="card-b">
+                        <h3>Digital Piano</h3><span class="tag">Keys</span>
+                        <p class="price">₹42,000</p><a class="btn small" href="contact.html">Enquire</a></div>
+                </div>
+                <div class="card" data-name="Drum Kit Percussion">
+                    <img src="images/drum-kit.svg" alt="Drum Kit">
+                    <div class="card-b">
+                        <h3>Drum Kit</h3><span class="tag">Percussion</span>
+                        <p class="price">₹28,000</p><a class="btn small" href="contact.html">Enquire</a></div>
+                </div>
+                <div class="card" data-name="Violin Strings">
+                    <img src="images/violin.svg" alt="Violin">
+                    <div class="card-b">
+                        <h3>Violin</h3><span class="tag">Strings</span>
+                        <p class="price">₹12,500</p><a class="btn small" href="contact.html">Enquire</a></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="foot-grid">
+            <div>
+                <h3>MelodyMart</h3>
+                <p>Instruments and friendly advice for music makers in Rajkot.
+                </p>
+            </div>
+            <div>
+                <h3>Explore</h3>
+                <ul class="footer-links">
                     <li><a href="products.html">Instruments</a></li>
                     <li><a href="gallery.html">Gallery</a></li>
                     <li><a href="contact.html">Contact</a></li>
-                    <li><a href="login.html">Login</a></li>
-                    <li><a href="register.html">Register</a></li>
                 </ul>
-            </nav>
-            <button id="themeBtn" class="theme-btn"
-                aria-label="Toggle theme">Dark mode</button>
-        </header>
-        <main>
-            <section class="hero">
-                <h1>Make music, starting here.</h1>
-                <p>Find guitars, keyboards, drums and more at our music shop in
-                    Rajkot.</p>
-                <form action="products.html" class="search-row">
-                    <input type="text" name="q" aria-label="Search instruments"
-                        placeholder="Search instruments (e.g. guitar)">
-                    <button class="btn" type="submit">Search</button>
-                </form>
-            </section>
-            <section class="section">
-                <h2>Featured Instruments</h2>
-                <div class="slider" id="slider">
-                    <div class="slide"><img src="images/acoustic-guitar.svg"
-                            alt="Acoustic Guitar">
-                        <div class="cap">Acoustic Guitar</div>
-                    </div>
-                    <div class="slide"><img src="images/digital-piano.svg"
-                            alt="Digital Piano">
-                        <div class="cap">Digital Piano</div>
-                    </div>
-                    <div class="slide"><img src="images/drum-kit.svg"
-                            alt="Drum Kit">
-                        <div class="cap">Drum Kit</div>
-                    </div>
-                    <div class="slide"><img src="images/violin.svg"
-                            alt="Violin">
-                        <div class="cap">Violin</div>
-                    </div>
-                    <div class="slide"><img src="images/trumpet.svg"
-                            alt="Trumpet">
-                        <div class="cap">Trumpet</div>
-                    </div>
-                    <button class="arrow prev" id="prev"
-                        aria-label="Previous slide"><span
-                            aria-hidden="true">&#8592;</span></button>
-                    <button class="arrow next" id="next"
-                        aria-label="Next slide"><span
-                            aria-hidden="true">&#8594;</span></button>
-                    <div class="dots" id="dots"></div>
-                </div>
-            </section>
-            <section class="section">
-                <h2>Popular Picks</h2>
-                <div class="grid">
-                    <div class="card" data-name="Acoustic Guitar Strings">
-                        <img src="images/acoustic-guitar.svg"
-                            alt="Acoustic Guitar">
-                        <div class="card-b">
-                            <h3>Acoustic Guitar</h3><span
-                                class="tag">Strings</span>
-                            <p class="price">₹8,500</p><a class="btn small"
-                                href="contact.html">Enquire</a></div>
-                    </div>
-                    <div class="card" data-name="Digital Piano Keys">
-                        <img src="images/digital-piano.svg" alt="Digital Piano">
-                        <div class="card-b">
-                            <h3>Digital Piano</h3><span class="tag">Keys</span>
-                            <p class="price">₹42,000</p><a class="btn small"
-                                href="contact.html">Enquire</a></div>
-                    </div>
-                    <div class="card" data-name="Drum Kit Percussion">
-                        <img src="images/drum-kit.svg" alt="Drum Kit">
-                        <div class="card-b">
-                            <h3>Drum Kit</h3><span class="tag">Percussion</span>
-                            <p class="price">₹28,000</p><a class="btn small"
-                                href="contact.html">Enquire</a></div>
-                    </div>
-                    <div class="card" data-name="Violin Strings">
-                        <img src="images/violin.svg" alt="Violin">
-                        <div class="card-b">
-                            <h3>Violin</h3><span class="tag">Strings</span>
-                            <p class="price">₹12,500</p><a class="btn small"
-                                href="contact.html">Enquire</a></div>
-                    </div>
-                </div>
-            </section>
-        </main>
-        <footer class="footer">
-            <div class="foot-grid">
-                <div>
-                    <h3>MelodyMart</h3>
-                    <p>Instruments and friendly advice for music makers in
-                        Rajkot.</p>
-                </div>
-                <div>
-                    <h3>Explore</h3>
-                    <ul class="footer-links">
-                        <li><a href="products.html">Instruments</a></li>
-                        <li><a href="gallery.html">Gallery</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h3>Visit or contact</h3>
-                    <p class="footer-contact"><img src="images/location.svg"
-                            alt><span>Race Course Road, Rajkot</span></p>
-                    <p class="footer-contact"><img src="images/phone.svg" alt><a
-                            href="tel:+919876543210">+91 98765 43210</a></p>
-                    <p class="footer-contact"><img src="images/email.svg" alt><a
-                            href="mailto:info@melodymart.com">info@melodymart.com</a></p>
-                </div>
             </div>
-            <p class="copy">© 2026 MelodyMart. All rights reserved.</p>
-        </footer>
-        <script src="js/script.js"></script>
-    </body>
+            <div>
+                <h3>Visit or contact</h3>
+                <p class="footer-contact"><img src="images/location.svg" alt><span>Race Course Road, Rajkot</span></p>
+                <p class="footer-contact"><img src="images/phone.svg" alt><a href="tel:+919876543210">+91 98765 43210</a></p>
+                <p class="footer-contact"><img src="images/email.svg" alt><a href="mailto:info@melodymart.com">info@melodymart.com</a></p>
+            </div>
+        </div>
+        <p class="copy">© 2026 MelodyMart. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
 
 </html>
